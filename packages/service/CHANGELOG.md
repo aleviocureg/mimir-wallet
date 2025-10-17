@@ -1,5 +1,31 @@
 # Changelog
 
+## [3.0.0](https://github.com/aleviocureg/mimir-wallet/compare/service-v2.32.0...service-v3.0.0) (2025-10-17)
+
+
+### ⚠ BREAKING CHANGES
+
+* implement omni-chain support with multi-network balances and transactions ([#198](https://github.com/aleviocureg/mimir-wallet/issues/198))
+
+### Features
+
+* add bounty manager dapp support for paseo chain ([#181](https://github.com/aleviocureg/mimir-wallet/issues/181)) ([9e92615](https://github.com/aleviocureg/mimir-wallet/commit/9e92615471ff68c40ef35fc48c6b82714ac42a35))
+* Add cross-chain calldata display component ([#291](https://github.com/aleviocureg/mimir-wallet/issues/291)) ([7659698](https://github.com/aleviocureg/mimir-wallet/commit/765969801a9ed965c758212e6a1466b945120a22))
+* Add dry run API support for transaction simulation ([#207](https://github.com/aleviocureg/mimir-wallet/issues/207)) ([b0e8d64](https://github.com/aleviocureg/mimir-wallet/commit/b0e8d6441e5c9166ff71237bb5ad729affc483da))
+* Add notification center feature ([#282](https://github.com/aleviocureg/mimir-wallet/issues/282)) ([31642ba](https://github.com/aleviocureg/mimir-wallet/commit/31642ba0b077f7255aecdb03bc69048e213fc95d))
+* Add proposer management for multisig members and enable propose transaction submission ([#171](https://github.com/aleviocureg/mimir-wallet/issues/171)) ([a55a9fd](https://github.com/aleviocureg/mimir-wallet/commit/a55a9fd06c1bc45418334a3beca166ce158991d4))
+* Add remote proxy support ([#236](https://github.com/aleviocureg/mimir-wallet/issues/236)) ([47cfa23](https://github.com/aleviocureg/mimir-wallet/commit/47cfa23427f0a2c5f9836bd5e98c71a33119b9d8))
+* add transaction subscription functionality ([#213](https://github.com/aleviocureg/mimir-wallet/issues/213)) ([2236f07](https://github.com/aleviocureg/mimir-wallet/commit/2236f07b6d4d4778d8e3038fee252e683c9ae81b))
+* Add zkVerify testnet supported ([#251](https://github.com/aleviocureg/mimir-wallet/issues/251)) ([fe4ba87](https://github.com/aleviocureg/mimir-wallet/commit/fe4ba870f2c7cf340af601e819d6621b45986212))
+* implement omni-chain support with multi-network balances and transactions ([#198](https://github.com/aleviocureg/mimir-wallet/issues/198)) ([b170645](https://github.com/aleviocureg/mimir-wallet/commit/b1706453491972fa714ff3b6260fc21c1cc5a9bf))
+* Improve UI display and user experience ([#218](https://github.com/aleviocureg/mimir-wallet/issues/218)) ([4138263](https://github.com/aleviocureg/mimir-wallet/commit/413826311b40da3aae6d961b0c2cc31a2e9a86fc))
+* Optimize balance retrieval logic ([#311](https://github.com/aleviocureg/mimir-wallet/issues/311)) ([aff227b](https://github.com/aleviocureg/mimir-wallet/commit/aff227bf296a1c2003126bba78a30e915493d1ca))
+* remove assethub next westend network ([#232](https://github.com/aleviocureg/mimir-wallet/issues/232)) ([c9583b9](https://github.com/aleviocureg/mimir-wallet/commit/c9583b96b7ecade09f8c40c02ede1a190b267d22))
+* remove batch restore functionality ([#204](https://github.com/aleviocureg/mimir-wallet/issues/204)) ([fe9d073](https://github.com/aleviocureg/mimir-wallet/commit/fe9d0738dc5973be7107db4d10f8f299adb0166f))
+* subscribe wallet accounts changed ([#176](https://github.com/aleviocureg/mimir-wallet/issues/176)) ([47c3c6c](https://github.com/aleviocureg/mimir-wallet/commit/47c3c6c6afe72ffdfb464f6c8d20b1506ca336b7))
+* **ui:** enhance transaction components and improve user experience ([#261](https://github.com/aleviocureg/mimir-wallet/issues/261)) ([7c4963d](https://github.com/aleviocureg/mimir-wallet/commit/7c4963db90701f109d91885dab1cc6cc833ff4f1))
+* **ui:** refactor create multisig UX with responsive design and step wizard ([#267](https://github.com/aleviocureg/mimir-wallet/issues/267)) ([cce980d](https://github.com/aleviocureg/mimir-wallet/commit/cce980dab5645a5a424a070f0881899650bc81bf))
+
 ## [2.32.0](https://github.com/mimir-labs/mimir-wallet/compare/service-v2.31.0...service-v2.32.0) (2025-10-14)
 
 
